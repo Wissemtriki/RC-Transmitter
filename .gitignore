@@ -1,0 +1,14 @@
+build/
+cmake-build-debug/
+*.bin
+*.elf
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
+sdkconfig
+sdkconfig.old
+.env
+
